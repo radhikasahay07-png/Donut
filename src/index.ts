@@ -28,7 +28,7 @@ app.event('member_left_channel', async ({ event, say }) => {
 })
 
 //a reference
-app.message('hii', async ({ message, say }) => {
+app.message('hie', async ({ message, say }) => {
 if(
 message.subtype === undefined||
 message.subtype === "bot_message"||
